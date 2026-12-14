@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>My Student Profile</h1>
+        <p>Welcome to my personal webpage!</p>
+    </header>
+
+    <hr>
+
+    <!-- Navigation Section -->
+    <nav>
+        <a href="#about">About Me</a> |
+        <a href="#skills">Skills</a> |
+        <a href="#academic">Academic Details</a> |
+        <a href="#contact">Contact Me</a>
+    </nav>
+
+    <hr>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- About Me -->
+        <section id="about">
+            <h2>About Me</h2>
+
+            <img src="profile.jpg"
+                 alt="My Profile Picture"
+                 width="150">
+
+            <p>Hello! I am a computer science student.</p>
+            <p>I am interested in web development,
+               programming and learning new technologies.</p>
+
+            <p>
+                Visit my
+                <a href="https://github.com/" target="_blank">
+                    GitHub Profile
+                </a>
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- Skills -->
+        <section id="skills">
+            <h2>My Skills</h2>
+
+            <h3>Technical Skills</h3>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>C Programming</li>
+            </ul>
+
+            <h3>Learning Goals</h3>
+            <ol>
+                <li>Learn Frontend Development</li>
+                <li>Learn Backend Development</li>
+                <li>Build Full Stack Projects</li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <!-- Academic Details -->
+        <section id="academic">
+            <h2>My Academic Details</h2>
+
+            <table border="1" cellpadding="8">
+                <thead>
+                    <tr>
+                        <th>Qualification</th>
+                        <th>Institution</th>
+                        <th>Stream</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Class 10</td>
+                        <td>School</td>
+                        <td>General</td>
+                    </tr>
+
+                    <tr>
+                        <td>Class 12</td>
+                        <td>School</td>
+                        <td>PCM</td>
+                    </tr>
+
+                    <tr>
+                        <td>B.Tech</td>
+                        <td>Graphic Era University</td>
+                        <td>CSE (AI & DS)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- Hobbies -->
+        <section id="hobbies">
+            <h2>My Hobbies</h2>
+
+            <ul>
+                <li>Reading</li>
+                <li>Coding</li>
+                <li>Learning New Technologies</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <!-- Contact Form -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Full Name:</label>
+                <input type="text"
+                       id="name"
+                       name="name"
+                       placeholder="Enter your name"
+                       required>
+
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email"
+                       id="email"
+                       name="email"
+                       placeholder="Enter your email"
+                       required>
+
+                <br><br>
+
+                <label for="password">Password:</label>
+                <input type="password"
+                       id="password"
+                       name="password"
+                       placeholder="Enter password"
+                       required>
+
+                <br><br>
+
+                <label for="age">Age:</label>
+                <input type="number"
+                       id="age"
+                       name="age"
+                       min="1"
+                       max="100">
+
+                <br><br>
+
+                <label for="dob">Date of Birth:</label>
+                <input type="date"
+                       id="dob"
+                       name="dob">
+
+                <br><br>
+
+                <p>Gender:</p>
+
+                <input type="radio"
+                       id="male"
+                       name="gender"
+                       value="Male">
+                <label for="male">Male</label>
+
+                <input type="radio"
+                       id="female"
+                       name="gender"
+                       value="Female">
+                <label for="female">Female</label>
+
+                <br><br>
+
+                <p>Interests:</p>
+
+                <input type="checkbox"
+                       id="coding"
+                       name="interest"
+                       value="Coding">
+                <label for="coding">Coding</label>
+
+                <input type="checkbox"
+                       id="reading"
+                       name="interest"
+                       value="Reading">
+                <label for="reading">Reading</label>
+
+                <br><br>
+
+                <label for="course">Select Course:</label>
+
+                <select id="course" name="course">
+                    <option value="">Choose a course</option>
+                    <option value="CSE">Computer Science</option>
+                    <option value="AI">Artificial Intelligence</option>
+                    <option value="DS">Data Science</option>
+                </select>
+
+                <br><br>
+
+                <label for="message">Your Message:</label>
+                <br>
+
+                <textarea id="message"
+                          name="message"
+                          rows="5"
+                          cols="30"
+                          placeholder="Write your message">
+                </textarea>
+
+                <br><br>
+
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My Student Profile</p>
+        <p>Created as my first HTML project.</p>
+    </footer>
+
+</body>
+</html>
